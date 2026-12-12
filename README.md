@@ -13,6 +13,36 @@ A real-time AI-powered assistant for visually impaired users. It uses a camera f
 
 ---
 
+## Project Prototype
+
+The project was developed as an assistive wearable concept for object detection and spoken guidance. The prototype photo shows the camera module, ultrasonic sensing hardware, and the wearable assembly.
+
+![AI Blind Assistant hardware prototype](images/hardware-prototype.webp)
+
+---
+
+## Project Showcase & Achievements
+
+### SRISHTI 2025 – Project Exhibition
+
+The project, titled **“Object Detection & Learning Assistant for Blinds,”** was presented at the SRISHTI 2025 exhibition at Sethu Institute of Technology.
+
+![Project team at the SRISHTI 2025 exhibition](images/team-exhibition.webp)
+
+### Project Presentation
+
+A photograph from the project's presentation and recognition event.
+
+![Project presentation and recognition moment](images/project-showcase.webp)
+
+### Technology Whiz Award 2024–2025
+
+The award plaque recognizes **Mohammed Safiq A**, CSE (AIML) Department, Sethu Institute of Technology, with the **Technology Whiz Award 2024–2025**.
+
+![Technology Whiz Award 2024–2025 presented to Mohammed Safiq A](images/technology-whiz-award.webp)
+
+---
+
 ## Requirements
 
 - Python 3.8+
@@ -67,7 +97,12 @@ Press **`q`** on the camera window to quit.
 ## Project Structure
 
 ```
-blind people/
+blind-people/
+├── images/
+│   ├── hardware-prototype.webp
+│   ├── team-exhibition.webp
+│   ├── project-showcase.webp
+│   └── technology-whiz-award.webp
 ├── main.py              # Main application
 ├── requirements.txt     # Python dependencies
 ├── yolov10m.pt          # YOLO object detection model
